@@ -1,0 +1,2 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+roman.dev.starter.log.config.LogAspectAutoConfiguration
